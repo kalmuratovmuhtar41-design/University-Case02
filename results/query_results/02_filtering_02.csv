@@ -1,0 +1,25 @@
+﻿id,group_id,status_id,full_name,email,admission_date
+1,1,1,Student 001,s1@example.org,2025-09-01
+21,1,1,Student 021,s21@example.org,2025-09-01
+41,1,1,Student 041,s41@example.org,2025-09-01
+61,1,1,Student 061,s61@example.org,2025-09-01
+81,1,1,Student 081,s81@example.org,2025-09-01
+101,1,1,Student 101,s101@example.org,2025-09-01
+121,1,1,Student 121,s121@example.org,2025-09-01
+141,1,1,Student 141,s141@example.org,2025-09-01
+2,2,1,Student 002,s2@example.org,2025-09-01
+22,2,1,Student 022,s22@example.org,2025-09-01
+42,2,1,Student 042,s42@example.org,2025-09-01
+62,2,1,Student 062,s62@example.org,2025-09-01
+82,2,1,Student 082,s82@example.org,2025-09-01
+102,2,1,Student 102,s102@example.org,2025-09-01
+122,2,1,Student 122,s122@example.org,2025-09-01
+142,2,1,Student 142,s142@example.org,2025-09-01
+3,3,1,Student 003,s3@example.org,2025-09-01
+23,3,1,Student 023,s23@example.org,2025-09-01
+43,3,1,Student 043,s43@example.org,2025-09-01
+63,3,1,Student 063,s63@example.org,2025-09-01
+83,3,1,Student 083,s83@example.org,2025-09-01
+103,3,1,Student 103,s103@example.org,2025-09-01
+123,3,1,Student 123,s123@example.org,2025-09-01
+143,3,1,Student 143,s143@example.org,2025-09-01
